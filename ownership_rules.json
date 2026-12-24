@@ -1,122 +1,619 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-24",
   "rules": [
-    { "path": "DCIM/Camera", "label": "系统相机原图", "sensitive": true },
-    { "path": "DCIM/Restored", "label": "已恢复相册原图", "sensitive": true },
-    { "path": "DCIM/.thumbnails", "label": "相册缩略图缓存", "safeJunk": true, "area": "ad_junk" },
-    { "path": "Pictures/.thumbnails", "label": "图片缩略图缓存", "safeJunk": true, "area": "ad_junk" },
-    { "path": "Movies/.thumbnails", "label": "视频缩略图缓存", "safeJunk": true, "area": "ad_junk" },
-    { "path": "DCIM/Screenshots", "label": "屏幕截图" },
-    { "path": "DCIM", "label": "相册目录" },
-    { "path": "Pictures/Screenshots", "label": "屏幕截图" },
-    { "path": "Pictures", "label": "图片目录" },
-    { "path": "Movies", "label": "视频目录" },
-    { "path": "Music", "label": "音乐目录" },
-    { "path": "Download/Browser", "label": "浏览器下载" },
-    { "path": "Download", "label": "系统下载" },
-    { "path": "Documents", "label": "个人文档", "sensitive": true },
-    { "path": "Recordings", "label": "通话与语音录音", "sensitive": true },
-    { "path": "MIUI/sound_recorder", "label": "小米录音原件", "packagePrefix": "com.miui", "sensitive": true },
-    { "path": "Sounds/CallRecord", "label": "通话录音原件", "sensitive": true },
-
-    { "path": "tencent/MicroMsg/Cache", "label": "微信外置缓存", "package": "com.tencent.mm", "area": "cache" },
-    { "path": "tencent/MicroMsg/xlog", "label": "微信运行加密日志", "package": "com.tencent.mm", "safeJunk": true, "area": "ad_junk" },
-    { "path": "tencent/MicroMsg/crash", "label": "微信崩溃转储碎片", "package": "com.tencent.mm", "safeJunk": true, "area": "ad_junk" },
-    { "path": "tencent/MicroMsg/recovery", "label": "微信恢复日志碎片", "package": "com.tencent.mm", "safeJunk": true, "area": "ad_junk" },
-    { "path": "tencent/MicroMsg/CheckResUpdate", "label": "微信热更临时包", "package": "com.tencent.mm", "area": "cache" },
-    { "path": "tencent/MicroMsg/WeiXin", "label": "微信保存相册媒体", "package": "com.tencent.mm", "area": "media" },
-    { "path": "tencent/MicroMsg/Download", "label": "微信接收文件", "package": "com.tencent.mm", "area": "media" },
-    { "path": "tencent/MicroMsg", "label": "微信聊天数据", "package": "com.tencent.mm", "area": "media" },
-    { "path": "Pictures/WeiXin", "label": "微信保存图片", "package": "com.tencent.mm", "area": "media" },
-    { "path": "Download/WeiXin", "label": "微信下载文件", "package": "com.tencent.mm", "area": "media" },
-    { "path": "tencent/wework", "label": "企业微信数据", "package": "com.tencent.wework", "area": "media" },
-
-    { "path": "tencent/QQfile_recv", "label": "QQ 接收文件", "package": "com.tencent.mobileqq", "area": "media" },
-    { "path": "tencent/MobileQQ/log", "label": "QQ 运行日志碎片", "package": "com.tencent.mobileqq", "safeJunk": true, "area": "ad_junk" },
-    { "path": "tencent/MobileQQ/diskcache", "label": "QQ 磁盘缓存", "package": "com.tencent.mobileqq", "area": "cache" },
-    { "path": "tencent/MobileQQ/thumb", "label": "QQ 缩略图碎片", "package": "com.tencent.mobileqq", "safeJunk": true, "area": "ad_junk" },
-    { "path": "tencent/MobileQQ", "label": "QQ 聊天数据", "package": "com.tencent.mobileqq", "area": "media" },
-    { "path": "tencent/TIMfile_recv", "label": "TIM 接收文件", "package": "com.tencent.tim", "area": "media" },
-    { "path": "tencent/msflogs", "label": "腾讯通信框架日志", "packagePrefix": "com.tencent", "safeJunk": true, "area": "ad_junk" },
-    { "path": "tencent/wtlogin", "label": "腾讯登录日志碎片", "packagePrefix": "com.tencent", "safeJunk": true, "area": "ad_junk" },
-    { "path": "tencent/tbs_live_log", "label": "腾讯 X5 内核日志", "packagePrefix": "com.tencent", "safeJunk": true, "area": "ad_junk" },
-    { "path": "Tencent", "label": "腾讯系应用", "packagePrefix": "com.tencent" },
-
-    { "path": "papegames", "label": "叠纸游戏核心资源", "packagePrefix": "com.papegames", "game": true, "area": "files" },
-    { "path": "InfinityNikki", "label": "无限暖暖核心资源", "packagePrefix": "com.papegames", "game": true, "area": "files" },
-    { "path": "LoveAndDeepspace", "label": "恋与深空核心资源", "packagePrefix": "com.papegames", "game": true, "area": "files" },
-    { "path": "miHoYo", "label": "米哈游核心资源", "packagePrefix": "com.miHoYo", "game": true, "area": "files" },
-    { "path": "HoYoverse", "label": "米哈游国际服资源", "packagePrefix": "com.HoYoverse", "game": true, "area": "files" },
-    { "path": "Hypergryph", "label": "鹰角网络核心资源", "packagePrefix": "com.hypergryph", "game": true, "area": "files" },
-    { "path": "KuroGame", "label": "库洛游戏核心资源", "packagePrefix": "com.kurogame", "game": true, "area": "files" },
-    { "path": " SeasunGame", "label": "西山居游戏资源", "packagePrefix": "com.seasun", "game": true, "area": "files" },
-    { "path": "ue4game", "label": "虚幻引擎手游核心目录", "game": true, "area": "files" },
-
-    { "path": "netease/cloudmusic/Cache", "label": "网易云音乐缓存", "package": "com.netease.cloudmusic", "area": "cache" },
-    { "path": "netease/cloudmusic/Ad", "label": "网易云开屏广告垃圾", "package": "com.netease.cloudmusic", "safeJunk": true, "area": "ad_junk" },
-    { "path": "netease/cloudmusic/Music", "label": "网易云下载歌曲", "package": "com.netease.cloudmusic", "area": "media" },
-    { "path": "netease/cloudmusic", "label": "网易云音乐", "package": "com.netease.cloudmusic" },
-    { "path": "netease", "label": "网易系应用", "packagePrefix": "com.netease" },
-
-    { "path": "snssdk/ad", "label": "字节/抖音广告垃圾", "package": "com.ss.android.ugc.aweme", "safeJunk": true, "area": "ad_junk" },
-    { "path": "ByteDance/ad", "label": "字节联盟广告缓存", "package": "com.ss.android.ugc.aweme", "safeJunk": true, "area": "ad_junk" },
-    { "path": "DCIM/Camera/douyin", "label": "抖音保存视频", "package": "com.ss.android.ugc.aweme", "area": "media" },
-    { "path": "Movies/douyin", "label": "抖音保存视频", "package": "com.ss.android.ugc.aweme", "area": "media" },
-    { "path": "kwai/ad", "label": "快手广告垃圾", "package": "com.smile.gifmaker", "safeJunk": true, "area": "ad_junk" },
-    { "path": "gifshow", "label": "快手视频缓存", "package": "com.smile.gifmaker", "area": "cache" },
-    { "path": "小红书", "label": "小红书保存媒体", "package": "com.xingin.xhs", "area": "media" },
-    { "path": "xhs", "label": "小红书缓存", "package": "com.xingin.xhs", "area": "cache" },
-    { "path": "sina/weibo/.log", "label": "微博运行日志碎片", "package": "com.sina.weibo", "safeJunk": true, "area": "ad_junk" },
-    { "path": "sina/weibo/storage/biz_keep/.ad", "label": "微博广告垃圾", "package": "com.sina.weibo", "safeJunk": true, "area": "ad_junk" },
-    { "path": "sina/weibo", "label": "微博", "package": "com.sina.weibo" },
-    { "path": "zhihu", "label": "知乎", "package": "com.zhihu.android" },
-
-    { "path": "pangle_ad", "label": "穿山甲联盟广告垃圾", "safeJunk": true, "area": "ad_junk" },
-    { "path": "bytedance_pangle", "label": "穿山甲广告碎片", "safeJunk": true, "area": "ad_junk" },
-    { "path": "gdtad", "label": "腾讯优量汇广告垃圾", "safeJunk": true, "area": "ad_junk" },
-    { "path": "GDTDOWNLOAD", "label": "优量汇广告推广安装包目录", "safeJunk": true, "area": "ad_junk" },
-    { "path": "ksad", "label": "快手联盟广告垃圾", "safeJunk": true, "area": "ad_junk" },
-    { "path": "mobads", "label": "百度百青藤广告垃圾", "safeJunk": true, "area": "ad_junk" },
-    { "path": "SplashAds", "label": "第三方开屏广告缓存", "safeJunk": true, "area": "ad_junk" },
-    { "path": "adcache", "label": "通用广告缓存碎片", "safeJunk": true, "area": "ad_junk" },
-    { "path": "umeng_cache", "label": "友盟统计日志碎片", "safeJunk": true, "area": "ad_junk" },
-    { "path": "crashlytics", "label": "崩溃统计日志碎片", "safeJunk": true, "area": "ad_junk" },
-
-    { "path": "baidu/tempdata", "label": "百度系临时垃圾", "packagePrefix": "com.baidu", "safeJunk": true, "area": "ad_junk" },
-    { "path": "baidu/pushservice", "label": "百度推送唤醒残留碎片", "packagePrefix": "com.baidu", "safeJunk": true, "area": "ad_junk" },
-    { "path": "tieba", "label": "百度贴吧", "package": "com.baidu.tieba" },
-    { "path": "BaiduNetdisk", "label": "百度网盘下载", "package": "com.baidu.netdisk", "area": "media" },
-    { "path": "baidu", "label": "百度系应用", "packagePrefix": "com.baidu" },
-
-    { "path": "bilibili/download", "label": "哔哩哔哩离线缓存视频", "package": "tv.danmaku.bili", "area": "media" },
-    { "path": "Pictures/bilibili", "label": "哔哩哔哩保存图片", "package": "tv.danmaku.bili", "area": "media" },
-    { "path": "bilibili", "label": "哔哩哔哩", "package": "tv.danmaku.bili" },
-    { "path": "UCDownloads", "label": "UC 浏览器下载", "package": "com.UCMobile", "area": "media" },
-    { "path": "Quark/Download", "label": "夸克网盘/浏览器下载", "package": "com.quark.browser", "area": "media" },
-    { "path": "Quark", "label": "夸克", "package": "com.quark.browser" },
-    { "path": "AndroidThunder", "label": "迅雷下载", "package": "com.xunlei.downloadprovider", "area": "media" },
-    { "path": "ThunderDownload", "label": "迅雷下载目录", "package": "com.xunlei.downloadprovider", "area": "media" },
-
-    { "path": "kgmusic/download", "label": "酷狗下载音乐", "package": "com.kugou.android", "area": "media" },
-    { "path": "kgmusic", "label": "酷狗音乐", "package": "com.kugou.android" },
-    { "path": "qqmusic/song", "label": "QQ 音乐下载歌曲", "package": "com.tencent.qqmusic", "area": "media" },
-    { "path": "qqmusic/splash_ad", "label": "QQ 音乐开屏广告", "package": "com.tencent.qqmusic", "safeJunk": true, "area": "ad_junk" },
-    { "path": "qqmusic", "label": "QQ 音乐", "package": "com.tencent.qqmusic" },
-
-    { "path": "DingTalk", "label": "钉钉办公文件", "package": "com.alibaba.android.rimet", "area": "media" },
-    { "path": "alipay", "label": "支付宝", "package": "com.eg.android.AlipayGphone" },
-    { "path": "taobao", "label": "手机淘宝", "package": "com.taobao.taobao" },
-    { "path": "IdleFish", "label": "闲鱼", "package": "com.taobao.idlefish" },
-    { "path": "jingdong", "label": "京东", "package": "com.jingdong.app.mall" },
-    { "path": "pinduoduo", "label": "拼多多", "package": "com.xunmeng.pinduoduo" },
-    { "path": "amap/log", "label": "高德地图运行日志", "package": "com.autonavi.minimap", "safeJunk": true, "area": "ad_junk" },
-    { "path": "autonavi", "label": "高德离线地图数据", "package": "com.autonavi.minimap" },
-    { "path": "KingsoftOffice", "label": "WPS 办公文档缓存", "package": "cn.wps.moffice_eng" },
-    { "path": "MIUI/debug_log", "label": "MIUI 系统调试日志碎片", "packagePrefix": "com.miui", "safeJunk": true, "area": "ad_junk" },
-    { "path": "Huawei", "label": "华为系统目录", "packagePrefix": "com.huawei" },
-    { "path": "MIUI", "label": "小米系统目录", "packagePrefix": "com.miui" },
-    { "path": "ColorOS", "label": "OPPO 系统目录", "packagePrefix": "com.coloros" }
+    {
+      "path": "DCIM/Camera",
+      "label": "系统相机原图",
+      "sensitive": true
+    },
+    {
+      "path": "DCIM/Restored",
+      "label": "已恢复相册原图",
+      "sensitive": true
+    },
+    {
+      "path": "DCIM/.thumbnails",
+      "label": "相册缩略图缓存",
+      "area": "ad_junk"
+    },
+    {
+      "path": "Pictures/.thumbnails",
+      "label": "图片缩略图缓存",
+      "area": "ad_junk"
+    },
+    {
+      "path": "Movies/.thumbnails",
+      "label": "视频缩略图缓存",
+      "area": "ad_junk"
+    },
+    {
+      "path": "DCIM/Screenshots",
+      "label": "屏幕截图"
+    },
+    {
+      "path": "DCIM",
+      "label": "相册目录"
+    },
+    {
+      "path": "Pictures/Screenshots",
+      "label": "屏幕截图"
+    },
+    {
+      "path": "Pictures",
+      "label": "图片目录"
+    },
+    {
+      "path": "Movies",
+      "label": "视频目录"
+    },
+    {
+      "path": "Music",
+      "label": "音乐目录"
+    },
+    {
+      "path": "Download/Browser",
+      "label": "浏览器下载"
+    },
+    {
+      "path": "Download",
+      "label": "系统下载"
+    },
+    {
+      "path": "Documents",
+      "label": "个人文档",
+      "sensitive": true
+    },
+    {
+      "path": "Recordings",
+      "label": "通话与语音录音",
+      "sensitive": true
+    },
+    {
+      "path": "MIUI/sound_recorder",
+      "label": "小米录音原件",
+      "packagePrefix": "com.miui",
+      "sensitive": true
+    },
+    {
+      "path": "Sounds/CallRecord",
+      "label": "通话录音原件",
+      "sensitive": true
+    },
+    {
+      "path": "tencent/MicroMsg/Cache",
+      "label": "微信外置缓存",
+      "package": "com.tencent.mm",
+      "area": "cache"
+    },
+    {
+      "path": "tencent/MicroMsg/xlog",
+      "label": "微信运行加密日志",
+      "package": "com.tencent.mm",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "tencent/MicroMsg/crash",
+      "label": "微信崩溃转储碎片",
+      "package": "com.tencent.mm",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "tencent/MicroMsg/recovery",
+      "label": "微信恢复日志碎片",
+      "package": "com.tencent.mm",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "tencent/MicroMsg/CheckResUpdate",
+      "label": "微信热更临时包",
+      "package": "com.tencent.mm",
+      "area": "cache"
+    },
+    {
+      "path": "tencent/MicroMsg/WeiXin",
+      "label": "微信保存相册媒体",
+      "package": "com.tencent.mm",
+      "area": "media"
+    },
+    {
+      "path": "tencent/MicroMsg/Download",
+      "label": "微信接收文件",
+      "package": "com.tencent.mm",
+      "area": "media"
+    },
+    {
+      "path": "tencent/MicroMsg",
+      "label": "微信聊天数据",
+      "package": "com.tencent.mm",
+      "area": "media"
+    },
+    {
+      "path": "Pictures/WeiXin",
+      "label": "微信保存图片",
+      "package": "com.tencent.mm",
+      "area": "media"
+    },
+    {
+      "path": "Download/WeiXin",
+      "label": "微信下载文件",
+      "package": "com.tencent.mm",
+      "area": "media"
+    },
+    {
+      "path": "tencent/wework",
+      "label": "企业微信数据",
+      "package": "com.tencent.wework",
+      "area": "media"
+    },
+    {
+      "path": "tencent/QQfile_recv",
+      "label": "QQ 接收文件",
+      "package": "com.tencent.mobileqq",
+      "area": "media"
+    },
+    {
+      "path": "tencent/MobileQQ/log",
+      "label": "QQ 运行日志碎片",
+      "package": "com.tencent.mobileqq",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "tencent/MobileQQ/diskcache",
+      "label": "QQ 磁盘缓存",
+      "package": "com.tencent.mobileqq",
+      "area": "cache"
+    },
+    {
+      "path": "tencent/MobileQQ/thumb",
+      "label": "QQ 缩略图碎片",
+      "package": "com.tencent.mobileqq",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "tencent/MobileQQ",
+      "label": "QQ 聊天数据",
+      "package": "com.tencent.mobileqq",
+      "area": "media"
+    },
+    {
+      "path": "tencent/TIMfile_recv",
+      "label": "TIM 接收文件",
+      "package": "com.tencent.tim",
+      "area": "media"
+    },
+    {
+      "path": "tencent/msflogs",
+      "label": "腾讯通信框架日志",
+      "packagePrefix": "com.tencent",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "tencent/wtlogin",
+      "label": "腾讯登录日志碎片",
+      "packagePrefix": "com.tencent",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "tencent/tbs_live_log",
+      "label": "腾讯 X5 内核日志",
+      "packagePrefix": "com.tencent",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "Tencent",
+      "label": "腾讯系应用",
+      "packagePrefix": "com.tencent"
+    },
+    {
+      "path": "papegames",
+      "label": "叠纸游戏核心资源",
+      "packagePrefix": "com.papegames",
+      "game": true,
+      "area": "files"
+    },
+    {
+      "path": "InfinityNikki",
+      "label": "无限暖暖核心资源",
+      "packagePrefix": "com.papegames",
+      "game": true,
+      "area": "files"
+    },
+    {
+      "path": "LoveAndDeepspace",
+      "label": "恋与深空核心资源",
+      "packagePrefix": "com.papegames",
+      "game": true,
+      "area": "files"
+    },
+    {
+      "path": "miHoYo",
+      "label": "米哈游核心资源",
+      "packagePrefix": "com.miHoYo",
+      "game": true,
+      "area": "files"
+    },
+    {
+      "path": "HoYoverse",
+      "label": "米哈游国际服资源",
+      "packagePrefix": "com.HoYoverse",
+      "game": true,
+      "area": "files"
+    },
+    {
+      "path": "Hypergryph",
+      "label": "鹰角网络核心资源",
+      "packagePrefix": "com.hypergryph",
+      "game": true,
+      "area": "files"
+    },
+    {
+      "path": "KuroGame",
+      "label": "库洛游戏核心资源",
+      "packagePrefix": "com.kurogame",
+      "game": true,
+      "area": "files"
+    },
+    {
+      "path": "SeasunGame",
+      "label": "西山居游戏资源",
+      "packagePrefix": "com.seasun",
+      "game": true,
+      "area": "files"
+    },
+    {
+      "path": "ue4game",
+      "label": "虚幻引擎手游核心目录",
+      "game": true,
+      "area": "files"
+    },
+    {
+      "path": "netease/cloudmusic/Cache",
+      "label": "网易云音乐缓存",
+      "package": "com.netease.cloudmusic",
+      "area": "cache"
+    },
+    {
+      "path": "netease/cloudmusic/Ad",
+      "label": "网易云开屏广告垃圾",
+      "package": "com.netease.cloudmusic",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "netease/cloudmusic/Music",
+      "label": "网易云下载歌曲",
+      "package": "com.netease.cloudmusic",
+      "area": "media"
+    },
+    {
+      "path": "netease/cloudmusic",
+      "label": "网易云音乐",
+      "package": "com.netease.cloudmusic"
+    },
+    {
+      "path": "netease",
+      "label": "网易系应用",
+      "packagePrefix": "com.netease"
+    },
+    {
+      "path": "snssdk/ad",
+      "label": "字节/抖音广告垃圾",
+      "package": "com.ss.android.ugc.aweme",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "ByteDance/ad",
+      "label": "字节联盟广告缓存",
+      "package": "com.ss.android.ugc.aweme",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "DCIM/Camera/douyin",
+      "label": "抖音保存视频",
+      "package": "com.ss.android.ugc.aweme",
+      "area": "media"
+    },
+    {
+      "path": "Movies/douyin",
+      "label": "抖音保存视频",
+      "package": "com.ss.android.ugc.aweme",
+      "area": "media"
+    },
+    {
+      "path": "kwai/ad",
+      "label": "快手广告垃圾",
+      "package": "com.smile.gifmaker",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "gifshow",
+      "label": "快手视频缓存",
+      "package": "com.smile.gifmaker",
+      "area": "cache"
+    },
+    {
+      "path": "小红书",
+      "label": "小红书保存媒体",
+      "package": "com.xingin.xhs",
+      "area": "media"
+    },
+    {
+      "path": "xhs",
+      "label": "小红书缓存",
+      "package": "com.xingin.xhs",
+      "area": "cache"
+    },
+    {
+      "path": "sina/weibo/.log",
+      "label": "微博运行日志碎片",
+      "package": "com.sina.weibo",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "sina/weibo/storage/biz_keep/.ad",
+      "label": "微博广告垃圾",
+      "package": "com.sina.weibo",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "sina/weibo",
+      "label": "微博",
+      "package": "com.sina.weibo"
+    },
+    {
+      "path": "zhihu",
+      "label": "知乎",
+      "package": "com.zhihu.android"
+    },
+    {
+      "path": "pangle_ad",
+      "label": "穿山甲联盟广告垃圾",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "bytedance_pangle",
+      "label": "穿山甲广告碎片",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "gdtad",
+      "label": "腾讯优量汇广告垃圾",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "GDTDOWNLOAD",
+      "label": "优量汇广告推广安装包目录",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "ksad",
+      "label": "快手联盟广告垃圾",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "mobads",
+      "label": "百度百青藤广告垃圾",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "SplashAds",
+      "label": "第三方开屏广告缓存",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "adcache",
+      "label": "通用广告缓存碎片",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "umeng_cache",
+      "label": "友盟统计日志碎片",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "crashlytics",
+      "label": "崩溃统计日志碎片",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "baidu/tempdata",
+      "label": "百度系临时垃圾",
+      "packagePrefix": "com.baidu",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "baidu/pushservice",
+      "label": "百度推送唤醒残留碎片",
+      "packagePrefix": "com.baidu",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "tieba",
+      "label": "百度贴吧",
+      "package": "com.baidu.tieba"
+    },
+    {
+      "path": "BaiduNetdisk",
+      "label": "百度网盘下载",
+      "package": "com.baidu.netdisk",
+      "area": "media"
+    },
+    {
+      "path": "baidu",
+      "label": "百度系应用",
+      "packagePrefix": "com.baidu"
+    },
+    {
+      "path": "bilibili/download",
+      "label": "哔哩哔哩离线缓存视频",
+      "package": "tv.danmaku.bili",
+      "area": "media"
+    },
+    {
+      "path": "Pictures/bilibili",
+      "label": "哔哩哔哩保存图片",
+      "package": "tv.danmaku.bili",
+      "area": "media"
+    },
+    {
+      "path": "bilibili",
+      "label": "哔哩哔哩",
+      "package": "tv.danmaku.bili"
+    },
+    {
+      "path": "UCDownloads",
+      "label": "UC 浏览器下载",
+      "package": "com.UCMobile",
+      "area": "media"
+    },
+    {
+      "path": "Quark/Download",
+      "label": "夸克网盘/浏览器下载",
+      "package": "com.quark.browser",
+      "area": "media"
+    },
+    {
+      "path": "Quark",
+      "label": "夸克",
+      "package": "com.quark.browser"
+    },
+    {
+      "path": "AndroidThunder",
+      "label": "迅雷下载",
+      "package": "com.xunlei.downloadprovider",
+      "area": "media"
+    },
+    {
+      "path": "ThunderDownload",
+      "label": "迅雷下载目录",
+      "package": "com.xunlei.downloadprovider",
+      "area": "media"
+    },
+    {
+      "path": "kgmusic/download",
+      "label": "酷狗下载音乐",
+      "package": "com.kugou.android",
+      "area": "media"
+    },
+    {
+      "path": "kgmusic",
+      "label": "酷狗音乐",
+      "package": "com.kugou.android"
+    },
+    {
+      "path": "qqmusic/song",
+      "label": "QQ 音乐下载歌曲",
+      "package": "com.tencent.qqmusic",
+      "area": "media"
+    },
+    {
+      "path": "qqmusic/splash_ad",
+      "label": "QQ 音乐开屏广告",
+      "package": "com.tencent.qqmusic",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "qqmusic",
+      "label": "QQ 音乐",
+      "package": "com.tencent.qqmusic"
+    },
+    {
+      "path": "DingTalk",
+      "label": "钉钉办公文件",
+      "package": "com.alibaba.android.rimet",
+      "area": "media"
+    },
+    {
+      "path": "alipay",
+      "label": "支付宝",
+      "package": "com.eg.android.AlipayGphone"
+    },
+    {
+      "path": "taobao",
+      "label": "手机淘宝",
+      "package": "com.taobao.taobao"
+    },
+    {
+      "path": "IdleFish",
+      "label": "闲鱼",
+      "package": "com.taobao.idlefish"
+    },
+    {
+      "path": "jingdong",
+      "label": "京东",
+      "package": "com.jingdong.app.mall"
+    },
+    {
+      "path": "pinduoduo",
+      "label": "拼多多",
+      "package": "com.xunmeng.pinduoduo"
+    },
+    {
+      "path": "amap/log",
+      "label": "高德地图运行日志",
+      "package": "com.autonavi.minimap",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "autonavi",
+      "label": "高德离线地图数据",
+      "package": "com.autonavi.minimap"
+    },
+    {
+      "path": "KingsoftOffice",
+      "label": "WPS 办公文档缓存",
+      "package": "cn.wps.moffice_eng"
+    },
+    {
+      "path": "MIUI/debug_log",
+      "label": "MIUI 系统调试日志碎片",
+      "packagePrefix": "com.miui",
+      "safeJunk": true,
+      "area": "ad_junk"
+    },
+    {
+      "path": "Huawei",
+      "label": "华为系统目录",
+      "packagePrefix": "com.huawei"
+    },
+    {
+      "path": "MIUI",
+      "label": "小米系统目录",
+      "packagePrefix": "com.miui"
+    },
+    {
+      "path": "ColorOS",
+      "label": "OPPO 系统目录",
+      "packagePrefix": "com.coloros"
+    }
   ],
   "packageLabels": {
     "com.papegames.infinitynikki": "无限暖暖",
