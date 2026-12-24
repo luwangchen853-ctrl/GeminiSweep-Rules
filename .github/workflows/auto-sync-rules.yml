@@ -1,0 +1,37 @@
+name: Auto Sync GeminiSweep Rules
+
+on:
+  schedule:
+    # 每周一凌晨 04:00 (北京时间 = UTC 周日 20:00) 自动抓取上游开源规则并合并
+    - cron: '0 20 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run rule sync & safety audit script
+        run: python3 scripts/sync_rules.py
+
+      - name: Commit and push updated ownership_rules.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet ownership_rules.json; then
+            echo "No rule changes detected."
+          else
+            git add ownership_rules.json
+            git commit -m "chore(rules): auto sync upstream open-source rules ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
